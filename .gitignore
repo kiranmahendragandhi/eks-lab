@@ -1,0 +1,29 @@
+# AWS credentials
+.aws/
+
+# kubeconfig
+.kube/
+
+# eksctl local files
+eksctl-*
+
+# Helm cache
+.helm/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
